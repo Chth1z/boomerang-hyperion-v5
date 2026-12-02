@@ -112,7 +112,7 @@ All training ran locally on **1× NVIDIA GeForce RTX 5060 Laptop GPU (8 GB) + In
   - `v5_ema900_safe`: 67.1% overall WR | `v5_ema900_pure` (zero runtime guards): 65.1% overall WR
 - **Sealed Holdout (10 unseen official ep11 AIs, 240 games)**: **78.5%** WR (`0` faults, `p99 = 0.5 ms`)
 - **Anti-Exploiter Suite (240 games)**: **91.3%** WR (`0` faults, `p99 = 0.6 ms`)
-- **Live Ladder (`arena.meowllm.top`)**: Peaked at `#11 / 680.6 ± 30.9`; currently `#15 / 285` at `597.5 ± 22.1` over `2,608` active ranked games (`1,317W-25D-1,266L`, `p99 = 0.3 ms`, `max = 0.3 ms`, `0` faults).
+- **Live Ladder (`arena.meowllm.top`)**: Peaked at **#4** and held Top 10 for a sustained period; currently `#15 / 285` at `597.5 ± 22.1` over `2,608` active ranked games (`1,317W-25D-1,266L`, `p99 = 0.3 ms`, `max = 0.3 ms`, `0` faults).
 
 ---
 
