@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.dll
+*.so
+*.dylib
+*.lib
+*.exp
+*.obj
+*.o
+*.exe
+*.out
+*.tmp.hpp
+.DS_Store
+Thumbs.db
+data/
+runs/
